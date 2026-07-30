@@ -30,4 +30,4 @@ allow-direct-references = true
 packages = ["Kurimod"]
 
 [tool.uv.sources]
-kurigram = { git = "https://github.com/KurimuzonAkuma/kurigram" }
+kurigram = { git = "https://github.com/KurimuzonAkuma/kurigram", rev = "793ef2460d48846b8c934c86b73a3a0f0645987f" }
