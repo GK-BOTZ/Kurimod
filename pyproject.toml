@@ -7,11 +7,11 @@ authors = [
 ]
 
 dependencies = [
-    "aiosqlite==0.22.1",
-    "pysocks==1.7.1",
-    "uvloop==0.22.1",
-    "warpcrypto==2.0.5",
-    "wzgram==3.0.25",
+    "aiosqlite",
+    "pysocks",
+    "uvloop",
+    "warpcrypto",
+    "wzgram",
 ]
 
 readme = "README.md"
