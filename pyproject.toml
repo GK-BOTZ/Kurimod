@@ -1,15 +1,19 @@
 [project]
 name = "Kurimod"
-version = "3.4.0"
-description = "A monkeypatcher add-on for Kurigram that does conversation handling"
+version = "3.5.0"
+description = "A monkeypatcher add-on for WZGram that does conversation handling"
 authors = [
-    { name = "JoyC", email = "joyc.vndm@gmail.com" }
+    { name = "GKBotz", email = "GKBotz@gmail.com" }
 ]
+
 dependencies = [
-    "pyrotgfork",
-    "pyaes>=1.6.1",
-    "python-socks>=2.8.1",
+    "aiosqlite==0.22.1",
+    "pysocks==1.7.1",
+    "uvloop==0.22.1",
+    "warpcrypto==2.0.5",
+    "wzgram==3.0.25",
 ]
+
 readme = "README.md"
 requires-python = ">= 3.11"
 
@@ -30,4 +34,4 @@ allow-direct-references = true
 packages = ["Kurimod"]
 
 [tool.uv.sources]
-pyrotgfork = { git = "https://github.com/TelegramPlayGround/pyrotgfork" }
+wzgram = { git = "https://github.com/rjriajul/wzgram" }
